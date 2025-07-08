@@ -9,6 +9,10 @@ requirements = []
 path = 'contracts/Farming-Co-op-Smart-Revenue-Sharing.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.member-voting]
+path = 'contracts/member-voting.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
