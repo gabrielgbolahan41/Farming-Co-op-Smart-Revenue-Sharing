@@ -17,6 +17,10 @@ epoch = 3.1
 path = 'contracts/emergency-fund.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.resource-marketplace]
+path = 'contracts/resource-marketplace.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
