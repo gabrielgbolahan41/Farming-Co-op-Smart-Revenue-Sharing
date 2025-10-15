@@ -1,0 +1,39 @@
+[project]
+name = 'Farming-Co-op-Smart-Revenue-Sharing'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Farming-Co-op-Smart-Revenue-Sharing]
+path = 'contracts/Farming-Co-op-Smart-Revenue-Sharing.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.member-voting]
+path = 'contracts/member-voting.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.emergency-fund]
+path = 'contracts/emergency-fund.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.resource-marketplace]
+path = 'contracts/resource-marketplace.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.member-reputation]
+path = 'contracts/member-reputation.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
